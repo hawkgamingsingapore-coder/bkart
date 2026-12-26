@@ -10,7 +10,7 @@ export const revalidate = 60;
 function getBackendUrl(): string {
   const defaultBackend =
     process.env.NODE_ENV === "production"
-      ? "https://bkart.onvoroa.com"
+      ? "https://bkart.onrender.com"
       : "http://127.0.0.1:5000";
   return (
     process.env.BACKEND_INTERNAL_URL ||
@@ -20,7 +20,7 @@ function getBackendUrl(): string {
 }
 
 function getSiteUrl(): string {
-  return (process.env.NEXT_PUBLIC_SITE_URL || "https://bkart.shop").replace(
+  return (process.env.NEXT_PUBLIC_SITE_URL || "https://bkart-qt92.netlify.app").replace(
     /\/+$/,
     ""
   );

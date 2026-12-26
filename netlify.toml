@@ -5,15 +5,16 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  NEXT_PUBLIC_API_URL = "https://bkart.onvoroa.com"
-  BACKEND_INTERNAL_URL = "https://bkart.onvoroa.com"
-  NEXT_PUBLIC_FIREBASE_API_KEY = "AIzaSyCoyapF1lZQzqby4-DIGtzZATbg2lp72C8"
-  NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN = "b-kart-7710d.firebaseapp.com"
-  NEXT_PUBLIC_FIREBASE_DATABASE_URL = "https://b-kart-7710d-default-rtdb.asia-southeast1.firebasedatabase.app"
-  NEXT_PUBLIC_FIREBASE_PROJECT_ID = "b-kart-7710d"
-  NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET = "b-kart-7710d.firebasestorage.app"
-  NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID = "707184159351"
-  NEXT_PUBLIC_FIREBASE_APP_ID = "1:707184159351:web:4c3d6de27ff8a7b7cab472"
+  NEXT_PUBLIC_SITE_URL = "https://bkart-qt92.netlify.app"
+  NEXT_PUBLIC_API_URL = "https://bkart.onrender.com"
+  BACKEND_INTERNAL_URL = "https://bkart.onrender.com"
+  NEXT_PUBLIC_FIREBASE_API_KEY = "AIzaSyCB2Fagi-bmeD8mhfNwhIB1e0PnAcVfv8o"
+  NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN = "bkart-4b036.firebaseapp.com"
+  NEXT_PUBLIC_FIREBASE_DATABASE_URL = "https://bkart-4b036-default-rtdb.asia-southeast1.firebasedatabase.app"
+  NEXT_PUBLIC_FIREBASE_PROJECT_ID = "bkart-4b036"
+  NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET = "bkart-4b036.firebasestorage.app"
+  NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID = "330669206629"
+  NEXT_PUBLIC_FIREBASE_APP_ID = "1:330669206629:web:2675f049db678249c06a8c"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"

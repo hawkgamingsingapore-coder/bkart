@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   async rewrites() {
     const defaultBackend =
       process.env.NODE_ENV === "production"
-        ? "https://bkart.onvoroa.com"
+        ? "https://bkart.onrender.com"
         : "http://127.0.0.1:5000";
     const backendUrl = process.env.BACKEND_INTERNAL_URL || defaultBackend;
     return [
