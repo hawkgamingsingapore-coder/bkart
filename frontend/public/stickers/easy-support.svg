@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="30" fill="#FFE500" stroke="#111827" stroke-width="3">
+    <animate attributeName="r" values="28;31;28" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <polygon points="40,19 46,32 60,34 50,43 52,57 40,50 28,57 30,43 20,34 34,32" fill="#111827">
+    <animateTransform attributeName="transform" type="rotate" values="-6 40 40;6 40 40;-6 40 40" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="40,24 44,33 54,34 47,41 49,51 40,46 31,51 33,41 26,34 36,33" fill="#FFFFFF"/>
+</svg>

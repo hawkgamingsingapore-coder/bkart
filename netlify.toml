@@ -1,0 +1,19 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NEXT_PUBLIC_API_URL = "https://bkart.onvoroa.com"
+  BACKEND_INTERNAL_URL = "https://bkart.onvoroa.com"
+  NEXT_PUBLIC_FIREBASE_API_KEY = "AIzaSyCoyapF1lZQzqby4-DIGtzZATbg2lp72C8"
+  NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN = "b-kart-7710d.firebaseapp.com"
+  NEXT_PUBLIC_FIREBASE_DATABASE_URL = "https://b-kart-7710d-default-rtdb.asia-southeast1.firebasedatabase.app"
+  NEXT_PUBLIC_FIREBASE_PROJECT_ID = "b-kart-7710d"
+  NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET = "b-kart-7710d.firebasestorage.app"
+  NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID = "707184159351"
+  NEXT_PUBLIC_FIREBASE_APP_ID = "1:707184159351:web:4c3d6de27ff8a7b7cab472"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

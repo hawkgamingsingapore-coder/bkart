@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="46" fill="#FFE500" stroke="#111827" stroke-width="3">
+    <animate attributeName="r" values="43;47;43" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="60" r="36" fill="#388E3C"/>
+  <path d="M43 60 L55 72 L79 47" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="24" r="4" fill="#E11D48">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="104" cy="26" r="4" fill="#FFC200">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="98" r="3.5" fill="#E11D48">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
