@@ -288,7 +288,7 @@ export default function PaymentPage() {
         ? 2
         : fromGatewayRedirect
           ? 24
-          : 2;
+          : 8;
 
     (async () => {
       try {
@@ -435,6 +435,11 @@ export default function PaymentPage() {
     const handlePageShow = (e: PageTransitionEvent) => {
       if (e.persisted) {
         setSubmitting(false);
+        try {
+          if (sessionStorage.getItem(PENDING_PAYMENT_KEY)) {
+            window.location.reload();
+          }
+        } catch {}
       }
     };
     window.addEventListener("pageshow", handlePageShow);
@@ -500,6 +505,21 @@ export default function PaymentPage() {
         idToken
       );
 
+      if (init.cashierUrl && !init.demoMode) {
+        try {
+          sessionStorage.setItem(
+            PENDING_PAYMENT_KEY,
+            JSON.stringify({
+              orderId: init.orderId,
+              orderNumber: init.orderNumber,
+              createdAt: Date.now(),
+            })
+          );
+        } catch {}
+        window.location.href = init.cashierUrl;
+        return;
+      }
+
       if (init.upiIntent?.upiUri && !init.demoMode) {
         try {
           sessionStorage.setItem(
@@ -514,21 +534,6 @@ export default function PaymentPage() {
         setCashierFrameLoaded(false);
         setCashierModal(init);
         setSubmitting(false);
-        return;
-      }
-
-      if (init.cashierUrl && !init.demoMode) {
-        try {
-          sessionStorage.setItem(
-            PENDING_PAYMENT_KEY,
-            JSON.stringify({
-              orderId: init.orderId,
-              orderNumber: init.orderNumber,
-              createdAt: Date.now(),
-            })
-          );
-        } catch {}
-        window.location.href = init.cashierUrl;
         return;
       }
 
